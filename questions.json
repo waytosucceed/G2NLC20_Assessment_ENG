@@ -1,0 +1,478 @@
+{
+  "heading": "select a topic",
+  "topics": [
+    {
+      "heading": "Syllable",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "How many syllables are in the word 'cat'?",
+    "questionSound": "",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Which word has 2 syllables?",
+    "questionSound": "",
+    "options": [
+      { "text": "Dog" },
+      { "text": "Fish" },
+      { "text": "Apple" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "How many syllables are in 'butterfly'?",
+    "questionSound": "",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" }
+    ],
+    "answer": 2
+  }
+]
+
+      
+    },
+    {
+      "heading": "Short vowel sound",
+      "questions": [
+  {
+    "questionNo": 4,
+    "question": "Hear the word and choose the vowel which makes the short vowel sound:<br>",
+    "questionSound": "./assests/sounds/qasounds/red.mp3",
+    "options": [
+      { "text": "a" },
+      { "text": "e" },
+      { "text": "u" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Hear the word and choose the vowel which makes the short vowel sound:<br>",
+    "questionSound": "./assests/sounds/qasounds/pin.mp3",
+    "options": [
+      { "text": "e" },
+      { "text": "a" },
+      { "text": "i" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Hear the word and choose the correct spelling:<br>",
+    "questionSound": "./assests/sounds/qasounds/cup.mp3",
+    "options": [
+      { "text": "Cap" },
+      { "text": "Cup" },
+      { "text": "Cop" }
+    ],
+    "answer": 1
+  }
+]
+
+
+      
+    },
+    {
+      "heading": "Long vowel sound",
+      "questions": [
+  {
+    "questionNo": 7,
+    "question": "Hear the word and choose which vowel made the long vowel sound.",
+    "questionSound": "./assests/sounds/qasounds/kite.mp3",
+    "options": [
+      { "text": "i" },
+      { "text": "e" },
+      { "text": "o" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "The word 'Few' has a long vowel sound for the vowel 'e.'",
+    "questionSound": "./assests/sounds/qasounds/few.mp3",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Hear the word and choose which vowel made the long vowel sound.",
+    "questionSound": "./assests/sounds/qasounds/boat.mp3",
+    "options": [
+      { "text": "o" },
+      { "text": "a" },
+      { "text": "i" }
+    ],
+    "answer": 0
+  }
+]
+
+
+      
+    },
+    {
+      "heading": "Words with f, ff and ph",
+      "questions": [
+  {
+    "questionNo": 10,
+    "question": "Which word is spelt correctly?<br><img width='40%' src='./assests/images/question/1.png'>",
+    "questionSound": "",
+    "options": [
+      { "text": "Elefant" },
+      { "text": "Elephant" },
+      { "text": "Elephent" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Which is the correct spelling? <br><img width='40%' src='./assests/images/question/2.png'>",
+    "questionSound": "",
+    "options": [
+      { "text": "Phish" },
+      { "text": "Fish" },
+      { "text": "Ffish" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Hear the word and choose the correct spelling",
+    "questionSound": "./assests/sounds/qasounds/stuff.mp3",
+    "options": [
+      { "text": "Stuf" },
+      { "text": "Stuph" },
+      { "text": "Stuff" }
+    ],
+    "answer": 2
+  }
+]
+
+
+      
+    },
+    {
+      "heading": "L and LL words",
+      "questions": [
+  {
+    "questionNo": 13,
+    "question": "Which word is spelt correctly? <br><img width='40%' src='./assests/images/question/3.png'>",
+    "questionSound": "",
+    "options": [
+      { "text": "Bel" },
+      { "text": "Bell" },
+      { "text": "Bele" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Hear the word and count the number of letters 'L' in that word",
+    "questionSound": "./assests/sounds/qasounds/little.mp3",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Hear the word and choose the correct spelling",
+    "questionSound": "./assests/sounds/qasounds/pill.mp3",
+    "options": [
+      { "text": "Pill" },
+      { "text": "Pil" },
+      { "text": "Pille" }
+    ],
+    "answer": 0
+  }
+]
+
+
+      
+    },
+    {
+      "heading": "C, Q, K Sound and Spellings",
+      "questions": [
+  {
+    "questionNo": 16,
+    "question": "Which word is spelt correctly? <br><img width='40%' src='./assests/images/question/4.png'>",
+    "questionSound": "",
+    "options": [
+      { "text": "Cat" },
+      { "text": "Kat" },
+      { "text": "Qat" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Which is the correct spelling? <br><img width='40%' src='./assests/images/question/5.png'>",
+    "questionSound": "",
+    "options": [
+      { "text": "Qween" },
+      { "text": "Kween" },
+      { "text": "Queen" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Hear the word and choose the correct spelling",
+    "questionSound": "./assests/sounds/qasounds/kite.mp3",
+    "options": [
+      { "text": "Kite" },
+      { "text": "Cite" },
+      { "text": "Qite" }
+    ],
+    "answer": 0
+  }
+]
+
+
+      
+    },
+    {
+      "heading": "Diphthongs “ee” and “ea”",
+      "questions": [
+  {
+    "questionNo": 19,
+    "question": "Which word has the 'e' sound at the end?",
+    "questionSound": "",
+    "options": [
+      { 
+        "text": "Cat",
+        "sound":"./assests/sounds/qasounds/cat.mp3",
+        "image":"./assests/images/option/1.png"
+      },
+      { "text": "Dog",
+        "sound":"./assests/sounds/qasounds/dog.mp3",
+        "image":"./assests/images/option/2.png"
+      },
+      { "text": "Tree",
+        "sound":"./assests/sounds/qasounds/tree.mp3",
+        "image":"./assests/images/option/3.png"
+      }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "How do you spell the word that means 'to look at'?",
+    "questionSound": "",
+    "options": [
+      { "text": "See" },
+      { "text": "Sea" },
+      { "text": "Sei" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "Which word has the 'ea' sound?",
+    "questionSound": "",
+    "options": [
+      { "text": "Read",
+        "sound":"./assests/sounds/qasounds/read.mp3",
+        "image":"./assests/images/option/4.png"
+      },
+      { "text": "Red",
+        "sound":"./assests/sounds/qasounds/red.mp3",
+        "image":"./assests/images/option/5.png"
+      }
+    ],
+    "answer": 0
+  }
+]
+
+
+
+      
+    },
+    {
+      "heading": "Diphthongs “oi”, “ou,” “ow,” and “oy”",
+      "questions": [
+  {
+    "questionNo": 22,
+    "question": "Which word has the /oy/ sound?",
+    "questionSound": "",
+    "options": [
+      { "text": "Boy",
+        "sound":"./assests/sounds/qasounds/boy.mp3",
+        "image":"./assests/images/option/6.png"
+      },
+      { "text": "Coin",
+        "sound":"./assests/sounds/qasounds/coin.mp3",
+        "image":"./assests/images/option/7.png"
+      },
+      { "text": "Cow",
+        "sound":"./assests/sounds/qasounds/cow.mp3",
+        "image":"./assests/images/option/8.png"
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "What word has the /oy/ sound?",
+    "questionSound": "",
+    "options": [
+      { "text": "Toy",
+        "sound":"./assests/sounds/qasounds/toy.mp3",
+        "image":"./assests/images/option/9.png"
+      },
+      { "text": "Out",
+        "sound":"./assests/sounds/qasounds/out.mp3",
+        "image":"./assests/images/option/10.png"
+      },
+      { "text": "Oil",
+        "sound":"./assests/sounds/qasounds/oil.mp3",
+        "image":"./assests/images/option/11.png"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 24,
+    "question": "Which word has the /ow/ sound?",
+    "questionSound": "",
+    "options": [
+      { "text": "Train",
+        "sound":"./assests/sounds/qasounds/train.mp3",
+        "image":"./assests/images/option/12.png"
+      },
+      { "text": "Joy",
+        "sound":"./assests/sounds/qasounds/joy.mp3",
+        "image":"./assests/images/option/13.png"
+      },
+      { "text": "House",
+        "sound":"./assests/sounds/qasounds/house.mp3",
+        "image":"./assests/images/option/14.png"
+      }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+      
+    },
+    {
+      "heading": "Diphthongs “ai” and “ay”",
+      "questions": [
+  {
+    "questionNo": 25,
+    "question": "Which word has the 'a' sound?",
+    "questionSound": "",
+    "options": [
+      { "text": "Cat",
+        "sound":"./assests/sounds/qasounds/cat.mp3",
+        "image":"./assests/images/option/1.png"
+      },
+      { "text": "Rain",
+        "sound":"./assests/sounds/qasounds/rain.mp3",
+        "image":"./assests/images/option/15.png"
+      },
+      { "text": "Boy",
+        "sound":"./assests/sounds/qasounds/boy.mp3",
+        "image":"./assests/images/option/6.png"
+      }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 26,
+    "question": "How do you spell the word that rhymes with 'way'?",
+    "questionSound": "./assests/sounds/qasounds/way.mp3",
+    "options": [
+      { "text": "Dai" },
+      { "text": "Dey" },
+      { "text": "Day" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 27,
+    "question": "Which word has the 'ay' sound?",
+    "questionSound": "",
+    "options": [
+      { "text": "Mail",
+        "sound":"./assests/sounds/qasounds/mail.mp3",
+        "image":"./assests/images/option/16.png"
+      },
+      { "text": "Play",
+        "sound":"./assests/sounds/qasounds/play.mp3",
+        "image":"./assests/images/option/17.png"
+      },
+      { "text": "Tree",
+        "sound":"./assests/sounds/qasounds/tree.mp3",
+        "image":"./assests/images/option/3.png"
+      }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+      
+    },
+    {
+      "heading": "Word Meanings",
+      "questions": [
+  {
+    "questionNo": 28,
+    "question": "What does 'forever' mean?",
+    "questionSound": "",
+    "options": [
+      { "text": "For a short time" },
+      { "text": "For all time; always" },
+      { "text": "Sometimes" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 29,
+    "question": "Which sentence uses 'wanted' correctly?",
+    "questionSound": "",
+    "options": [
+      { "text": "I wanted a new toy for my birthday." },
+      { "text": "I wanted my shoes on the roof." },
+      { "text": "I wanted to the school." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 30,
+    "question": "What does the word 'slick' mean?",
+    "questionSound": "",
+    "options": [
+      { "text": "rough or bumpy" },
+      { "text": "smooth or slippery" },
+      { "text": "loud and noisy" }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+
+      
+    }
+  ]
+}
